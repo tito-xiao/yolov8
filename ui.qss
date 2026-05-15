@@ -1,0 +1,59 @@
+/* ui.qss */
+
+/* 顶部整体横幅容器 */
+QFrame#headerFrame {
+    background-color: #eaf2f8; 
+    border-radius: 8px;
+    border: 2px solid #5dade2;
+}
+
+/* 分组框 */
+QGroupBox#controlGroup, QGroupBox#logGroup {
+    font-weight: bold; 
+    font-size: 14px;
+    color: #34495e;
+}
+
+/* 统一按钮样式：去彩色，调整 padding */
+QPushButton {
+    font-weight: normal; 
+    padding: 6px 15px; 
+    border-radius: 4px;
+    border: 1px solid #bdc3c7;
+    background-color: #f8f9f9; 
+    color: #2c3e50;
+}
+
+QPushButton:hover {
+    background-color: #e5e7e9;
+}
+
+/* 专门针对只有图标的小按钮，减小左右内边距防止被裁切 */
+QPushButton#smallIconBtn {
+    padding: 4px 6px;
+}
+
+/* 视频显示画面容器 */
+QLabel#videoScreen {
+    border: 2px solid #bdc3c7; 
+    background-color: #d5d8dc; 
+    border-radius: 5px;
+}
+
+/* 身份识别结果框 */
+QTextBrowser#trackInfoBox {
+    background-color: white; 
+    color: #2c3e50; 
+    font-size: 14px; 
+    font-weight: normal;
+    border: 2px solid #bdc3c7; 
+    border-radius: 5px;
+    padding: 8px;
+}
+
+/* 系统日志框内部文本 */
+QTextBrowser#logBrowser {
+    font-weight: normal; 
+    font-size: 13px; 
+    color: black;
+}
